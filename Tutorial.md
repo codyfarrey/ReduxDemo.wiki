@@ -1,7 +1,7 @@
 # Downloading Packages
 
 `npm install --save redux;`
-`npm install --save react-redux;'
+`npm install --save react-redux;`
 
 # Creating Store and Provider
 ## In App.js
